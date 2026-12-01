@@ -29,4 +29,17 @@
    <origin>STUDIOASSIST</origin>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>5bca4374-83fc-4660-b27b-b4c4e726ad33</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>260f9c5f-d143-4cea-bb64-ce58ef212840</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://hexure.com/'</defaultValue>
+      <description></description>
+      <id>260f9c5f-d143-4cea-bb64-ce58ef212840</id>
+      <masked>false</masked>
+      <name>page_url</name>
+   </variable>
 </TestCaseEntity>

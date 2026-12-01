@@ -19,6 +19,12 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-4 Client Login and Current Clients portal links/Client Login links open intended destinations</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>30c9da73-c8c8-43e0-b88e-3f8e3daecf71</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>270fd5d4-27b9-4204-bd87-97baf9063783</guid>
@@ -26,5 +32,11 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-4 Client Login and Current Clients portal links/Footer Trust Center link matches portal destination</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>ef2f5375-7663-46cf-b5ee-9443f7813871</variableId>
+      </variableLink>
    </testCaseLink>
 </TestSuiteEntity>

@@ -19,6 +19,12 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Mobile Menu Opens and Groups Expand</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>260f9c5f-d143-4cea-bb64-ce58ef212840</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>7d608a31-5d0d-41cf-8a54-40f7cd3a4797</guid>
@@ -26,6 +32,12 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Solutions Menu Shows All Groups and Links</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>9ec248d3-227c-4f64-bd8a-b88286064bda</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>c52dddaa-5af9-411b-82e6-37b9a6a6739a</guid>
@@ -33,6 +45,12 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Logo Returns to Hexure Homepage</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>4f7d3876-5b85-4c67-975f-f39834c2820f</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>d8573155-dd1a-4ac9-a728-73ba0de9b0a7</guid>
@@ -40,13 +58,25 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Menus Work with Keyboard Navigation</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>cdc9ea8c-2d45-4471-ae13-153f9b822995</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>ad01638a-ed65-4db7-a129-43b92a04aea9</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/About Us Menu Shows All Listed Links</testCaseId>
+      <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/About Us Menu Shows All Listed Links - Global Profile Variable Example</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>15c05998-0390-4ce9-bc9a-47d49d2b2309</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>9b722696-89c2-43b1-9924-2d80c8e4a950</guid>
@@ -54,6 +84,12 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Resources Menu Shows Resource Links and Groups</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>cb9d73d7-7ee1-4155-8377-b27136824c2f</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>7f354bff-6185-474e-b63a-d1930754031b</guid>
@@ -61,6 +97,12 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Products Menu Shows All Groups and Links</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>a4b18fb8-bf98-47fb-b2c7-600f08127c9d</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>c30ea6df-648a-4365-b3fe-8c455fbe8758</guid>
@@ -68,6 +110,12 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Rapid Menu Switching Keeps One Panel Open</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>9bb9eda9-7a9e-4c36-8cd1-7896a7f86e05</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>9913c70a-a13e-4699-bb37-69b200086630</guid>
@@ -75,6 +123,12 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Resizing Across Breakpoint Keeps Menu Usable</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>ed5fd012-5fdb-421e-a5fc-c20a6ded306d</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>59d4b377-2378-4cb3-b95b-bd5c4b03962c</guid>
@@ -82,13 +136,25 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Header Menu Links Open Matching Pages</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>27bc1786-194c-4dc4-8341-f93ce211731f</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>13e9e615-1187-49a0-84d3-b7a85ab82122</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Dropdown Panels Fit Target Viewports</testCaseId>
+      <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Dropdown Panels Fit Target Viewports - Data File and Checkpoint Demo</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>d39916cf-bb71-49b5-871b-c864737f8a77</variableId>
+      </variableLink>
    </testCaseLink>
    <testCaseLink>
       <guid>10793cbf-b80b-469c-98f3-a80758c34b35</guid>
@@ -96,5 +162,11 @@
       <isRun>true</isRun>
       <testCaseId>Test Cases/HEXURE-2 Global header and mega-menu navigation/Menu Closes Outside</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>bc26d4e5-f298-4be1-961d-0b2eaaadb8e2</variableId>
+      </variableLink>
    </testCaseLink>
 </TestSuiteEntity>

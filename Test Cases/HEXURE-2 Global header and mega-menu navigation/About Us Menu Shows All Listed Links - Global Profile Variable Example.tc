@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
-   <description>Automated version of manual test case 21124555.</description>
-   <name>Dropdown Panels Fit Target Viewports</name>
+   <description>Automated version of manual test case 21124560.</description>
+   <name>About Us Menu Shows All Listed Links - Global Profile Variable Example</name>
    <tag>GenAI</tag>
    <integratedEntity>
       <productName>TESTOPS</productName>
@@ -28,5 +28,18 @@
    <comment></comment>
    <origin>STUDIOASSIST</origin>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>50e7fb66-e61c-4405-9f87-74d31ea954d2</testCaseGuid>
+   <testCaseGuid>1abc3102-5c84-4be6-ad36-aaa8c3c81cee</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>15c05998-0390-4ce9-bc9a-47d49d2b2309</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://hexure.com/'</defaultValue>
+      <description></description>
+      <id>15c05998-0390-4ce9-bc9a-47d49d2b2309</id>
+      <masked>false</masked>
+      <name>page_url</name>
+   </variable>
 </TestCaseEntity>
